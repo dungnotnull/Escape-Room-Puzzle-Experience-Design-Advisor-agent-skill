@@ -1,0 +1,437 @@
+{
+  "skill_name": "escape-room-puzzle-design-advisor",
+  "description": "Comprehensive test suite for escape room puzzle design advisor skill",
+  "evals": [
+    {
+      "id": 1,
+      "name": "puzzle_classification_basic",
+      "prompt": "I'm designing a puzzle where players need to find a key hidden in a book to open a locked drawer. What type of puzzle is this and what design patterns should I follow?",
+      "expected_output": "Classification as lock-and-key puzzle with design patterns for hide-and-seek mechanics",
+      "domain": "puzzle_taxonomy",
+      "complexity": "simple",
+      "assertions": [
+        {
+          "name": "identifies_puzzle_type",
+          "type": "contains",
+          "expected": "lock-and-key",
+          "description": "Should correctly identify as lock-and-key puzzle type"
+        },
+        {
+          "name": "provides_design_patterns",
+          "type": "contains",
+          "expected": "design pattern",
+          "description": "Should provide design patterns for this puzzle type"
+        },
+        {
+          "name": "mentions_best_practices",
+          "type": "contains",
+          "expected": "best practice",
+          "description": "Should include best practices for lock-and-key puzzles"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "sequence_puzzle_analysis",
+      "prompt": "Players need to activate five switches in the correct order based on portraits of historical figures. What should I consider for this sequence puzzle?",
+      "expected_output": "Analysis covering sequence puzzle design, chronological ordering, and common pitfalls",
+      "domain": "puzzle_taxonomy",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "identifies_sequence_type",
+          "type": "contains",
+          "expected": "sequence",
+          "description": "Should identify as sequence puzzle"
+        },
+        {
+          "name": "addresses_ordering_clarity",
+          "type": "contains",
+          "expected": "order",
+          "description": "Should discuss how to make order clear"
+        },
+        {
+          "name": "mentions_common_pitfalls",
+          "type": "contains",
+          "expected": "pitfall",
+          "description": "Should warn about sequence puzzle pitfalls"
+        }
+      ]
+    },
+    {
+      "id": "name": "meta_puzzle_guidance",
+      "prompt": "I want to create a meta-puzzle where players realize that the first letters of all previous puzzle answers spell out the final code. How should I design this?",
+      "expected_output": "Guidance on meta-puzzle design, integration of previous puzzles, and player realization techniques",
+      "domain": "puzzle_taxonomy",
+      "complexity": "complex",
+      "assertions": [
+        {
+          "name": "identifies_meta_puzzle",
+          "type": "contains",
+          "expected": "meta-puzzle",
+          "description": "Should identify as meta-puzzle"
+        },
+        {
+          "name": "discusses_integration",
+          "type": "contains",
+          "expected": "integration",
+          "description": "Should discuss how to integrate with other puzzles"
+        },
+        {
+          "name": "addresses_realization",
+          "type": "contains",
+          "expected": "realize",
+          "description": "Should discuss how players discover the meta layer"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "difficulty_curve_design",
+      "prompt": "I'm designing a 60-minute room with 8 puzzles. How should I pace the difficulty throughout the experience?",
+      "expected_output": "Difficulty curve design with recommended progression and challenge density targets",
+      "domain": "flow_pacing",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "mentions_difficulty_progression",
+          "type": "contains",
+          "expected": "difficulty",
+          "description": "Should discuss difficulty progression"
+        },
+        {
+          "name": "provides_timing_guidance",
+          "type": "contains",
+          "expected": "time",
+          "description": "Should provide timing/phasing guidance"
+        },
+        {
+          "name": "addresses_challenge_density",
+          "type": "contains",
+          "expected": "challenge",
+          "description": "Should mention challenge density"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "frustration_wall_analysis",
+      "prompt": "Playtesters are spending 15 minutes on one puzzle and getting frustrated. The puzzle is supposed to be medium difficulty (6/10). What's wrong and how do I fix it?",
+      "expected_output": "Analysis of frustration wall causes and specific adjustment strategies",
+      "domain": "flow_pacing",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "identifies_frustration_indicators",
+          "type": "contains",
+          "expected": "frustration",
+          "description": "Should recognize frustration indicators"
+        },
+        {
+          "name": "provides_solutions",
+          "type": "contains",
+          "expected": "adjustment",
+          "description": "Should suggest specific adjustments"
+        },
+        {
+          "name": "mentions_hint_system",
+          "type": "contains",
+          "expected": "hint",
+          "description": "Should suggest hint system improvements"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "narrative_integration_review",
+      "prompt": "I have a haunted mansion theme but my puzzles feel generic. How can I better integrate the narrative into the puzzle design?",
+      "expected_output": "Narrative integration strategies with specific techniques for haunted mansion theme",
+      "domain": "narrative",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "assesses_integration_level",
+          "type": "contains",
+          "expected": "integration",
+          "description": "Should discuss narrative integration"
+        },
+        {
+          "name": "provides_specific_techniques",
+          "type": "contains",
+          "expected": "environmental",
+          "description": "Should suggest environmental storytelling"
+        },
+        {
+          "name": "addresses_thematic_coherence",
+          "type": "contains",
+          "expected": "theme",
+          "description": "Should address thematic coherence"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "accessibility_review",
+      "prompt": "I'm designing a puzzle that requires matching colored symbols. Is this accessible and what should I consider?",
+      "expected_output": "Accessibility analysis covering color vision, alternative approaches, and inclusive design",
+      "domain": "accessibility",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "addresses_color_vision",
+          "type": "contains",
+          "expected": "color",
+          "description": "Should address color vision accessibility"
+        },
+        {
+          "name": "suggests_alternatives",
+          "type": "contains",
+          "expected": "alternative",
+          "description": "Should suggest alternative approaches"
+        },
+        {
+          "name": "mentions_inclusive_design",
+          "type": "contains",
+          "expected": "inclusive",
+          "description": "Should discuss inclusive design principles"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "hint_system_design",
+      "prompt": "I need a hint system for a difficult pattern recognition puzzle (8/10 difficulty). What hint levels should I design?",
+      "expected_output": "Progressive hint structure with 4 levels and timing recommendations",
+      "domain": "hints",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "provides_progression",
+          "type": "contains",
+          "expected": "level",
+          "description": "Should provide progressive hint levels"
+        },
+        {
+          "name": "includes_timing",
+          "type": "contains",
+          "expected": "time",
+          "description": "Should include timing recommendations"
+        },
+        {
+          "name": "addresses_difficulty",
+          "type": "contains",
+          "expected": "8",
+          "description": "Should account for high difficulty rating"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "playtesting_guidance",
+      "prompt": "I'm about to playtest my room for the first time. What should I observe and measure?",
+      "expected_output": "Playtesting methodology covering observation protocols, data collection, and analysis",
+      "domain": "playtesting",
+      "complexity": "complex",
+      "assertions": [
+        {
+          "name": "provides_observation_framework",
+          "type": "contains",
+          "expected": "observe",
+          "description": "Should provide observation guidance"
+        },
+        {
+          "name": "includes_data_collection",
+          "type": "contains",
+          "expected": "data",
+          "description": "Should discuss data collection methods"
+        },
+        {
+          "name": "mentions_analysis_methods",
+          "type": "contains",
+          "expected": "analyze",
+          "description": "Should cover analysis approaches"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "red_herring_design",
+      "prompt": "I want to add some red herrings to my room but I don't want to frustrate players. What's the right approach?",
+      "expected_output": "Red herring design principles with fairness considerations and risk mitigation",
+      "domain": "puzzle_taxonomy",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "addresses_fairness",
+          "type": "contains",
+          "expected": "fair",
+          "description": "Should discuss fairness principles"
+        },
+        {
+          "name": "provides_examples",
+          "type": "contains",
+          "expected": "example",
+          "description": "Should provide examples of good red herrings"
+        },
+        {
+          "name": "warns_risks",
+          "type": "contains",
+          "expected": "risk",
+          "description": "Should warn about potential risks"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "comprehensive_room_design",
+      "prompt": "Design a complete 45-minute escape room experience with a spy theme. Include 6 puzzles with appropriate difficulty progression, narrative integration, and accessibility considerations.",
+      "expected_output": "Complete room design with puzzle sequence, difficulty analysis, narrative integration, and accessibility review",
+      "domain": "comprehensive",
+      "complexity": "complex",
+      "assertions": [
+        {
+          "name": "provides_puzzle_sequence",
+          "type": "contains",
+          "expected": "puzzle",
+          "description": "Should include puzzle designs"
+        },
+        {
+          "name": "includes_difficulty_curve",
+          "type": "contains",
+          "expected": "difficulty",
+          "description": "Should address difficulty progression"
+        },
+        {
+          "name": "integrates_narrative",
+          "type": "contains",
+          "expected": "story",
+          "description": "Should integrate spy theme narrative"
+        },
+        {
+          "name": "addresses_accessibility",
+          "type": "contains",
+          "expected": "accessib",
+          "description": "Should include accessibility considerations"
+        },
+        {
+          "name": "provides_timing",
+          "type": "contains",
+          "expected": "45",
+          "description": "Should account for 45-minute duration"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "physical_puzzle_accessibility",
+      "prompt": "I have a puzzle that requires players to lift a heavy lid to reveal clues. Is this accessible and what should I consider?",
+      "expected_output": "Accessibility analysis for physical puzzles with alternative approaches and accommodations",
+      "domain": "accessibility",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "identifies_physical_barriers",
+          "type": "contains",
+          "expected": "physical",
+          "description": "Should identify physical accessibility barriers"
+        },
+        {
+          "name": "suggests_alternatives",
+          "type": "contains",
+          "expected": "alternative",
+          "description": "Should suggest alternative approaches"
+        },
+        {
+          "name": "addresses_strength_requirements",
+          "type": "contains",
+          "expected": "strength",
+          "description": "Should address strength requirements"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "flow_state_analysis",
+      "prompt": "Analyze my puzzle sequence: Puzzle 1 (easy, 0-8 min), Puzzle 2 (medium, 8-20 min), Puzzle 3 (hard, 20-35 min), Puzzle 4 (very hard, 35-45 min). Is this good pacing?",
+      "expected_output": "Flow state analysis with challenge density evaluation and pacing recommendations",
+      "domain": "flow_pacing",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "analyzes_progression",
+          "type": "contains",
+          "expected": "progression",
+          "description": "Should analyze difficulty progression"
+        },
+        {
+          "name": "calculates_density",
+          "type": "contains",
+          "expected": "density",
+          "description": "Should assess challenge density"
+        },
+        {
+          "name": "identifies_flow_issues",
+          "type": "contains",
+          "expected": "flow",
+          "description": "Should identify flow state issues"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "hybrid_puzzle_classification",
+      "prompt": "I have a puzzle where players find objects (lock-and-key) but must arrange them in a specific pattern (pattern recognition). How should I classify and design this?",
+      "expected_output": "Hybrid puzzle classification with dominant type determination and design guidance",
+      "domain": "puzzle_taxonomy",
+      "complexity": "medium",
+      "assertions": [
+        {
+          "name": "identifies_hybrid_nature",
+          "type": "contains",
+          "expected": "hybrid",
+          "description": "Should recognize hybrid nature"
+        },
+        {
+          "name": "determines_dominant_type",
+          "type": "contains",
+          "expected": "dominant",
+          "description": "Should determine dominant challenge type"
+        },
+        {
+          "name": "provides_design_guidance",
+          "type": "contains",
+          "expected": "design",
+          "description": "Should provide design guidance for hybrid"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "diegetic_coherence_check",
+      "prompt": "Review my escape room for diegetic coherence: modern office theme with a medieval-style puzzle. Is this problematic?",
+      "expected_output": "Diegetic coherence analysis identifying thematic inconsistency and suggesting improvements",
+      "domain": "narrative",
+      "complexity": "simple",
+      "assertions": [
+        {
+          "name": "identifies_incoherence",
+          "type": "contains",
+          "expected": "inconsistent",
+          "description": "Should identify thematic inconsistency"
+        },
+        {
+          "name": "suggests_improvements",
+          "type": "contains",
+          "expected": "improve",
+          "description": "Should suggest improvements"
+        },
+        {
+          "name": "addresses_diegetic_justification",
+          "type": "contains",
+          "expected": "diegetic",
+          "description": "Should discuss diegetic justification"
+        }
+      ]
+    }
+  ]
+}

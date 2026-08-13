@@ -1,0 +1,150 @@
+{
+  "skill_name": "escape-room-puzzle-design-advisor",
+  "version": "1.0.0",
+  "description": "Comprehensive escape room puzzle and experience design advisor",
+
+  "analysis_settings": {
+    "default_analysis_depth": "comprehensive",
+    "include_playtesting_guidance": true,
+    "include_accessibility_considerations": true,
+    "include_narrative_integration": true,
+    "detail_level": "full"
+  },
+
+  "accessibility": {
+    "strictness_level": "standard",
+    "dimensions": [
+      "physical",
+      "visual",
+      "auditory",
+      "cognitive",
+      "neurodiversity",
+      "age_experience"
+    ],
+    "default_accommodations": {
+      "wheelchair_accessible": true,
+      "color_alternatives": true,
+      "audio_alternatives": true,
+      "cognitive_support": true,
+      "sensory_friendly_options": true
+    },
+    "wcag_compliance": "2.1_AA"
+  },
+
+  "hint_system": {
+    "progression_type": "hybrid_adaptive",
+    "default_timing": {
+      "easy_puzzle": {
+        "level_1": 3,
+        "level_2": 7,
+        "level_3": 12,
+        "level_4": 20
+      },
+      "medium_puzzle": {
+        "level_1": 5,
+        "level_2": 10,
+        "level_3": 15,
+        "level_4": 20
+      },
+      "hard_puzzle": {
+        "level_1": 8,
+        "level_2": 15,
+        "level_3": 25,
+        "level_4": 30
+      }
+    },
+    "delivery_mechanisms": [
+      "environmental",
+      "character",
+      "physical_object",
+      "game_master"
+    ],
+    "escalation_strategy": "progressive"
+  },
+
+  "flow_state": {
+    "target_engagement": "flow",
+    "difficulty_curve": "staircase_progression",
+    "challenge_density_target": {
+      "minimum": 4.0,
+      "maximum": 8.0,
+      "optimal": 6.0
+    },
+    "time_windows": {
+      "analysis_window_minutes": 15,
+      "warm_up_phase": "0-10%",
+      "early_game": "10-30%",
+      "mid_game": "30-60%",
+      "late_game": "60-85%",
+      "final_phase": "85-100%"
+    }
+  },
+
+  "puzzle_taxonomy": {
+    "primary_types": [
+      "lock_and_key",
+      "sequence",
+      "pattern_recognition",
+      "physical_mechanical",
+      "meta_puzzle"
+    ],
+    "classification_method": "dominant_challenge",
+    "hybrid_detection": true,
+    "meta_layer_detection": true
+  },
+
+  "narrative_integration": {
+    "target_integration_level": "level_3_integrated",
+    "diegetic_coherence_required": true,
+    "environmental_storytelling": true,
+    "thematic_consistency": "strict",
+    "character_justification": true
+  },
+
+  "playtesting": {
+    "observation_method": "structured",
+    "data_collection": {
+      "timing": true,
+      "behavioral": true,
+      "verbal_protocol": true,
+      "physical_interaction": true
+    },
+    "testing_phases": [
+      "internal_review",
+      "user_testing",
+      "iteration",
+      "final_validation"
+    ],
+    "sample_size_recommendation": "5-10 groups"
+  },
+
+  "output_formats": {
+    "analysis": "structured_report",
+    "design_proposal": "structured_template",
+    "classification": "puzzle_type_report",
+    "recommendations": "actionable_list",
+    "error_handling": "graceful_fallback"
+  },
+
+  "error_handling": {
+    "missing_reference_file": "use_core_methodology",
+    "unclear_request": "ask_clarification",
+    "framework_mismatch": "adapt_and_note",
+    "multiple_domains": "integrate_and_prioritize"
+  },
+
+  "quality_standards": {
+    "research_based": true,
+    "structured_output": true,
+    "actionable_recommendations": true,
+    "accessibility_considerations": true,
+    "guardrails_enforced": true
+  },
+
+  "logging": {
+    "level": "INFO",
+    "include_reference_access": true,
+    "include_methodology_applied": true,
+    "include_recommendations_made": true
+  }
+}
